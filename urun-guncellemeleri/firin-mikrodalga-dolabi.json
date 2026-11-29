@@ -3,7 +3,8 @@
   "ad": "Fırın Mikrodalga Dolabı",
   "kapak": "img/firin-mikrodalga-dolabi/magaza.webp",
   "aletler": [
-    "Yıldız tornavida"
+    "Yıldız tornavida",
+    "Çekiç"
   ],
   "adimlar": [
     {
@@ -25,6 +26,30 @@
     {
       "no": 1,
       "tur": "adim",
+      "baslik": "Kavelaları tablaların uçlarındaki deliklere elle hizalayın; çekiçle vurarak oturtun",
+      "detay": "Kavelalar ayrı poşette gelir. Her kavelayı tablanın ucundaki deliğe elle hizalayın; üst başlığına çekiçle vurarak sonuna kadar oturtun. Kavelanın ucu dışarıda kalır. D alt ve E üst tablanın iki ucuna 3'er, G, H, I ara tablalar ile F rafın iki ucuna 2'şer kavela takılır: toplam 28.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v10/01a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v10/01b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v10/01c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 0.7,
+        "son": 6.7
+      }
+    },
+    {
+      "no": 2,
+      "tur": "adim",
       "baslik": "D alt tablanın dört ayağını hazır tabanlara çevirerek takın",
       "detay": "",
       "kareler": [
@@ -42,12 +67,12 @@
         }
       ],
       "klip": {
-        "bas": 0.7,
-        "son": 3.3
+        "bas": 6.7,
+        "son": 9.3
       }
     },
     {
-      "no": 2,
+      "no": 3,
       "tur": "adim",
       "baslik": "Alt tablayı A sol yana hizalayın; minifiksleri kilitleyin",
       "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
@@ -66,12 +91,12 @@
         }
       ],
       "klip": {
-        "bas": 3.3,
-        "son": 11.0
+        "bas": 9.3,
+        "son": 17.0
       }
     },
     {
-      "no": 3,
+      "no": 4,
       "tur": "adim",
       "baslik": "Alt bölme üstünü A sol yana hizalayın; minifiksleri kilitleyin",
       "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
@@ -90,12 +115,12 @@
         }
       ],
       "klip": {
-        "bas": 11.0,
-        "son": 17.2
+        "bas": 17.0,
+        "son": 23.2
       }
     },
     {
-      "no": 4,
+      "no": 5,
       "tur": "adim",
       "baslik": "Fırın üstü tablayı A sol yana hizalayın; minifiksleri kilitleyin",
       "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
@@ -114,12 +139,12 @@
         }
       ],
       "klip": {
-        "bas": 17.2,
-        "son": 23.4
+        "bas": 23.2,
+        "son": 29.4
       }
     },
     {
-      "no": 5,
+      "no": 6,
       "tur": "adim",
       "baslik": "Mikrodalga üstü tablayı A sol yana hizalayın; minifiksleri kilitleyin",
       "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
@@ -138,12 +163,12 @@
         }
       ],
       "klip": {
-        "bas": 23.4,
-        "son": 29.6
+        "bas": 29.4,
+        "son": 35.6
       }
     },
     {
-      "no": 6,
+      "no": 7,
       "tur": "adim",
       "baslik": "Kısa sabit rafı A sol yana hizalayın; minifiksleri kilitleyin",
       "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
@@ -162,12 +187,12 @@
         }
       ],
       "klip": {
-        "bas": 29.6,
-        "son": 35.8
+        "bas": 35.6,
+        "son": 41.8
       }
     },
     {
-      "no": 7,
+      "no": 8,
       "tur": "adim",
       "baslik": "Üst tablayı A sol yana hizalayın; minifiksleri kilitleyin",
       "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
@@ -186,12 +211,12 @@
         }
       ],
       "klip": {
-        "bas": 35.8,
-        "son": 43.5
+        "bas": 41.8,
+        "son": 49.5
       }
     },
     {
-      "no": 8,
+      "no": 9,
       "tur": "adim",
       "baslik": "C arkalığı sol yan ve alt tabla kanallarına geçirin",
       "detay": "3 mm arkalık kanala geçer. Yakın çekimde kanalın gerçek model kesiti gösterilir. Kanalın kesin üretim ölçüleri ayrıca doğrulanmalıdır.",
@@ -210,12 +235,12 @@
         }
       ],
       "klip": {
-        "bas": 43.5,
-        "son": 47.5
+        "bas": 49.5,
+        "son": 53.5
       }
     },
     {
-      "no": 9,
+      "no": 10,
       "tur": "adim",
       "baslik": "B sağ yanı kanala ve bağlantılara oturtup minifiksleri kilitleyin",
       "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
@@ -234,12 +259,12 @@
         }
       ],
       "klip": {
-        "bas": 47.5,
-        "son": 71.7
+        "bas": 53.5,
+        "son": 77.7
       }
     },
     {
-      "no": 10,
+      "no": 11,
       "tur": "adim",
       "baslik": "Gövdeyi dik konuma alın; K kapağın menteşe kollarını tabanlara düz kaydırarak geçirin",
       "detay": "Kapağı destekleyin. Menteşe üzerindeki sabitleme vidası gevşek kalırken kolu tabana düz kaydırarak geçirin. Vidayı çıkarmayın.",
@@ -258,12 +283,12 @@
         }
       ],
       "klip": {
-        "bas": 71.7,
-        "son": 75.5
+        "bas": 77.7,
+        "son": 81.5
       }
     },
     {
-      "no": 11,
+      "no": 12,
       "tur": "adim",
       "baslik": "K kapağın menteşeleri üzerindeki gevşek sabitleme vidalarını sıkın",
       "detay": "Kol tam oturduktan sonra menteşe üzerindeki gevşek sabitleme vidasını el tornavidasıyla sıkın. İkinci menteşede de aynı işlemi tekrarlayın.",
@@ -282,12 +307,12 @@
         }
       ],
       "klip": {
-        "bas": 75.5,
-        "son": 81.9
+        "bas": 81.5,
+        "son": 87.9
       }
     },
     {
-      "no": 12,
+      "no": 13,
       "tur": "adim",
       "baslik": "K kapağı destekleyerek açılıp kapanmasını kontrol edin",
       "detay": "",
@@ -306,12 +331,12 @@
         }
       ],
       "klip": {
-        "bas": 81.9,
-        "son": 86.6
+        "bas": 87.9,
+        "son": 92.6
       }
     },
     {
-      "no": 13,
+      "no": 14,
       "tur": "adim",
       "baslik": "J kapağın menteşe kollarını tabanlara düz kaydırarak geçirin",
       "detay": "Kapağı destekleyin. Menteşe üzerindeki sabitleme vidası gevşek kalırken kolu tabana düz kaydırarak geçirin. Vidayı çıkarmayın.",
@@ -330,12 +355,12 @@
         }
       ],
       "klip": {
-        "bas": 86.6,
-        "son": 90.5
+        "bas": 92.6,
+        "son": 96.5
       }
     },
     {
-      "no": 14,
+      "no": 15,
       "tur": "adim",
       "baslik": "J kapağın menteşeleri üzerindeki gevşek sabitleme vidalarını sıkın",
       "detay": "Kol tam oturduktan sonra menteşe üzerindeki gevşek sabitleme vidasını el tornavidasıyla sıkın. İkinci menteşede de aynı işlemi tekrarlayın.",
@@ -354,12 +379,12 @@
         }
       ],
       "klip": {
-        "bas": 90.5,
-        "son": 96.9
+        "bas": 96.5,
+        "son": 102.9
       }
     },
     {
-      "no": 15,
+      "no": 16,
       "tur": "adim",
       "baslik": "J kapağı destekleyerek açılıp kapanmasını kontrol edin",
       "detay": "",
@@ -378,12 +403,12 @@
         }
       ],
       "klip": {
-        "bas": 96.9,
-        "son": 101.6
+        "bas": 102.9,
+        "son": 107.6
       }
     },
     {
-      "no": 16,
+      "no": 17,
       "tur": "adim",
       "baslik": "K kapağın kulpunu dıştan tutun; iki vidasını içten sıkın",
       "detay": "",
@@ -402,12 +427,12 @@
         }
       ],
       "klip": {
-        "bas": 101.6,
-        "son": 113.0
+        "bas": 107.6,
+        "son": 119.0
       }
     },
     {
-      "no": 17,
+      "no": 18,
       "tur": "adim",
       "baslik": "J kapağın kulpunu dıştan tutun; iki vidasını içten sıkın",
       "detay": "",
@@ -426,12 +451,12 @@
         }
       ],
       "klip": {
-        "bas": 113.0,
-        "son": 124.4
+        "bas": 119.0,
+        "son": 130.4
       }
     },
     {
-      "no": 18,
+      "no": 19,
       "tur": "adim",
       "baslik": "Minifiks kapaklarını takın ve birleşimleri kontrol edin",
       "detay": "",
@@ -446,12 +471,12 @@
         }
       ],
       "klip": {
-        "bas": 124.4,
-        "son": 125.4
+        "bas": 130.4,
+        "son": 131.4
       }
     },
     {
-      "no": 19,
+      "no": 20,
       "tur": "son",
       "baslik": "Kurulum tamamlandı — cihaz uyumu ve sabitlemeleri kontrol edin",
       "detay": "İnceleme taslağı. Cihaz havalandırması, raf yükleri ve duvar sabitlemesi üretim/numune kontrolü bekler.",
@@ -466,12 +491,12 @@
         }
       ],
       "klip": {
-        "bas": 125.4,
-        "son": 128.0
+        "bas": 131.4,
+        "son": 134.0
       }
     }
   ],
-  "video": "klip/firin-mikrodalga-dolabi-v09-tam.mp4",
+  "video": "klip/firin-mikrodalga-dolabi-v10-kavela.mp4",
   "fps": 10,
-  "pdf": "pdf/URUN-09_kurulum_Vidali_Mentese_TASLAK_v08_2026-11-29.pdf"
+  "pdf": "pdf/URUN-09_kurulum_Kavela_TASLAK_v10_2026-11-29.pdf"
 }

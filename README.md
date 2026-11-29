@@ -22,7 +22,8 @@
 `olustur.py` bu kayıtları aynı ürünün eski çıktılarının üzerine uygular; böylece tekrar
 üretimde eski montaj talimatları geri gelmez. Görsel/video/PDF yolları depoya göredir.
 Fırın–mikrodalga dolabının güncel kaydı 3 mm geçmeli arkalığı ve düz geçirildikten sonra
-üzerindeki gevşek vida sıkılan menteşeyi gösterir. v09 videosunda tüm 18 montaj adımı, hazırlık ve son kontrol animasyonludur.
+üzerindeki gevşek vida sıkılan menteşeyi gösterir. v10 videosunda kavela hazırlığı dahil tüm 19 montaj adımı, hazırlık ve son kontrol animasyonludur.
+Kavelalar ayrı poşette gelir; gövde birleştirilmeden önce tablaların uçlarına çekiçle oturtulur.
 Kamera 28 minifiks, 4 menteşe sabitleme vidası ve 4 kulp vidasını yakın planda takip eder.
 Basılı PDF, ürünün ilk ve son adımından açılır. Diğer ürünlerin kayıtları korunur.
 
