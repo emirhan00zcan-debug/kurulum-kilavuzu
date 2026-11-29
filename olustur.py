@@ -8,6 +8,7 @@ Kart görseli: img/<slug>/magaza.webp varsa (magaza.py ile mağazadan indirilen 
 klip/<slug>.mp4 ve .json varsa (klipler.py çıktısı) adımlar kılavuzda montaj animasyonuyla oynar; yoksa yalnız
 görseller gösterilir."""
 import datetime
+import hashlib
 import json
 import os
 import re
@@ -189,6 +190,10 @@ def main():
 
     # Yerelde çift tıkla açılan sürüm: artifact iskeletini uygulama.html'in başına ekler.
     govde = open(os.path.join(BURASI, 'uygulama.html'), encoding='utf-8').read()
+    with open(os.path.join(BURASI, 'veri.js'), 'rb') as f:
+        surum = hashlib.sha256(f.read().replace(b'\r\n', b'\n')).hexdigest()[:12]
+    govde = re.sub(r'<script src="veri\.js(?:\?[^\"]*)?"></script>',
+                   f'<script src="veri.js?v={surum}"></script>', govde)
     iskelet = ('<!doctype html>\n<html lang="tr">\n<head>\n<meta charset="utf-8">\n'
                '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
                '<style>html{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}'
