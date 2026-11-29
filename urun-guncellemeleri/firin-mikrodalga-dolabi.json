@@ -26,20 +26,20 @@
     {
       "no": 1,
       "tur": "adim",
-      "baslik": "Kavelaları tablaların uçlarındaki deliklere elle hizalayın; çekiçle vurarak oturtun",
-      "detay": "Kavelalar ayrı poşette gelir. Her kavelayı tablanın ucundaki deliğe elle hizalayın; üst başlığına çekiçle vurarak sonuna kadar oturtun. Kavelanın ucu dışarıda kalır. D alt ve E üst tablanın iki ucuna 3'er, G, H, I ara tablalar ile F rafın iki ucuna 2'şer kavela takılır: toplam 28.",
+      "baslik": "Kavelaları tablaların yüzündeki kenar yuvalarına üstten yerleştirin; başlığına çekiçle vurarak oturtun",
+      "detay": "Kavelalar ayrı poşette gelir. Kavelanın geniş gövdesini tablanın yüzündeki kenar yuvasına üstten elle hizalayın; üst başlığına çekiçle vurarak oturtun. Yivli uzun ucu tablanın kenarından dışarıda kalır; paneller birleşirken bu uç karşı paneldeki deliğe girer. D alt ve E üst tablanın iki ucunda 3'er, G, H, I ara tablalar ile F rafın iki ucunda 2'şer kavela: toplam 28.",
       "kareler": [
         {
           "tur": "a",
-          "src": "img/firin-mikrodalga-dolabi/v10/01a_islem.webp"
+          "src": "img/firin-mikrodalga-dolabi/v10r02/01a_islem.webp"
         },
         {
           "tur": "b",
-          "src": "img/firin-mikrodalga-dolabi/v10/01b_yakin.webp"
+          "src": "img/firin-mikrodalga-dolabi/v10r02/01b_yakin.webp"
         },
         {
           "tur": "c",
-          "src": "img/firin-mikrodalga-dolabi/v10/01c_sonuc.webp"
+          "src": "img/firin-mikrodalga-dolabi/v10r02/01c_sonuc.webp"
         }
       ],
       "klip": {
@@ -496,7 +496,7 @@
       }
     }
   ],
-  "video": "klip/firin-mikrodalga-dolabi-v10-kavela.mp4",
+  "video": "klip/firin-mikrodalga-dolabi-v10-kavela-r02.mp4",
   "fps": 10,
-  "pdf": "pdf/URUN-09_kurulum_Kavela_TASLAK_v10_2026-11-29.pdf"
+  "pdf": "pdf/URUN-09_kurulum_Kavela_TASLAK_v10_r02_2026-11-29.pdf"
 }
