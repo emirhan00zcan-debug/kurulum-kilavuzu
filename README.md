@@ -21,8 +21,9 @@
 İncelenmiş ürün revizyonları `urun-guncellemeleri/<ürün>.json` içinde tutulur.
 `olustur.py` bu kayıtları aynı ürünün eski çıktılarının üzerine uygular; böylece tekrar
 üretimde eski montaj talimatları geri gelmez. Görsel/video/PDF yolları depoya göredir.
-Fırın–mikrodalga dolabının v08 kaydı 3 mm geçmeli arkalığı ve düz geçirildikten sonra
-üzerindeki gevşek vida sıkılan menteşeyi gösterir. Menteşe adımları 10–15 animasyonludur.
+Fırın–mikrodalga dolabının güncel kaydı 3 mm geçmeli arkalığı ve düz geçirildikten sonra
+üzerindeki gevşek vida sıkılan menteşeyi gösterir. v09 videosunda tüm 18 montaj adımı, hazırlık ve son kontrol animasyonludur.
+Kamera 28 minifiks, 4 menteşe sabitleme vidası ve 4 kulp vidasını yakın planda takip eder.
 Basılı PDF, ürünün ilk ve son adımından açılır. Diğer ürünlerin kayıtları korunur.
 
 ## Dosyalar

@@ -16,7 +16,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/00c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 0.0,
+        "son": 0.7
+      }
     },
     {
       "no": 1,
@@ -36,7 +40,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/01c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 0.7,
+        "son": 3.3
+      }
     },
     {
       "no": 2,
@@ -56,7 +64,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/02c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 3.3,
+        "son": 11.0
+      }
     },
     {
       "no": 3,
@@ -76,7 +88,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/03c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 11.0,
+        "son": 17.2
+      }
     },
     {
       "no": 4,
@@ -96,7 +112,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/04c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 17.2,
+        "son": 23.4
+      }
     },
     {
       "no": 5,
@@ -116,7 +136,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/05c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 23.4,
+        "son": 29.6
+      }
     },
     {
       "no": 6,
@@ -136,7 +160,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/06c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 29.6,
+        "son": 35.8
+      }
     },
     {
       "no": 7,
@@ -156,7 +184,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/07c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 35.8,
+        "son": 43.5
+      }
     },
     {
       "no": 8,
@@ -176,7 +208,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/08c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 43.5,
+        "son": 47.5
+      }
     },
     {
       "no": 9,
@@ -196,7 +232,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/09c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 47.5,
+        "son": 71.7
+      }
     },
     {
       "no": 10,
@@ -218,8 +258,8 @@
         }
       ],
       "klip": {
-        "bas": 0.0,
-        "son": 3.9
+        "bas": 71.7,
+        "son": 75.5
       }
     },
     {
@@ -242,8 +282,8 @@
         }
       ],
       "klip": {
-        "bas": 3.9,
-        "son": 10.2
+        "bas": 75.5,
+        "son": 81.9
       }
     },
     {
@@ -266,8 +306,8 @@
         }
       ],
       "klip": {
-        "bas": 10.2,
-        "son": 15.0
+        "bas": 81.9,
+        "son": 86.6
       }
     },
     {
@@ -290,8 +330,8 @@
         }
       ],
       "klip": {
-        "bas": 15.0,
-        "son": 18.8
+        "bas": 86.6,
+        "son": 90.5
       }
     },
     {
@@ -314,8 +354,8 @@
         }
       ],
       "klip": {
-        "bas": 18.8,
-        "son": 25.2
+        "bas": 90.5,
+        "son": 96.9
       }
     },
     {
@@ -338,8 +378,8 @@
         }
       ],
       "klip": {
-        "bas": 25.2,
-        "son": 30.0
+        "bas": 96.9,
+        "son": 101.6
       }
     },
     {
@@ -360,7 +400,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/16c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 101.6,
+        "son": 113.0
+      }
     },
     {
       "no": 17,
@@ -380,7 +424,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/17c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 113.0,
+        "son": 124.4
+      }
     },
     {
       "no": 18,
@@ -396,7 +444,11 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/18c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 124.4,
+        "son": 125.4
+      }
     },
     {
       "no": 19,
@@ -412,10 +464,14 @@
           "tur": "c",
           "src": "img/firin-mikrodalga-dolabi/v08/19c_sonuc.webp"
         }
-      ]
+      ],
+      "klip": {
+        "bas": 125.4,
+        "son": 128.0
+      }
     }
   ],
-  "video": "klip/firin-mikrodalga-dolabi-v08.mp4",
+  "video": "klip/firin-mikrodalga-dolabi-v09-tam.mp4",
   "fps": 10,
   "pdf": "pdf/URUN-09_kurulum_Vidali_Mentese_TASLAK_v08_2026-11-29.pdf"
 }
