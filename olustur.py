@@ -110,6 +110,30 @@ def aletler(adimlar):
     return a
 
 
+def urun_guncellemelerini_uygula(urunler):
+    """Keep reviewed revisions when regenerating older SketchUp exports."""
+    klasor = os.path.join(BURASI, 'urun-guncellemeleri')
+    if not os.path.isdir(klasor):
+        return urunler
+    sonuc = list(urunler)
+    for dosya in sorted(os.listdir(klasor)):
+        if not dosya.endswith('.json'):
+            continue
+        with open(os.path.join(klasor, dosya), encoding='utf-8') as f:
+            urun = json.load(f)
+        yollar = [urun['kapak']] + [k['src'] for a in urun['adimlar'] for k in a['kareler']]
+        yollar += [urun[k] for k in ('video', 'pdf') if urun.get(k)]
+        for yol in yollar:
+            if not os.path.isfile(os.path.join(BURASI, yol)):
+                raise FileNotFoundError('Güncel ürün dosyası eksik: ' + yol)
+        index = next((i for i, eski in enumerate(sonuc) if eski['slug'] == urun['slug']), None)
+        if index is None:
+            sonuc.append(urun)
+        else:
+            sonuc[index] = urun
+    return sonuc
+
+
 def main():
     yedek = json.load(open(os.path.join(BURASI, 'basliklar.json'), encoding='utf-8'))
     urunler = []
@@ -158,6 +182,7 @@ def main():
         print(f'{urun}: {son - 1} adım, {sum(len(a["kareler"]) for a in adimlar)} kare'
               + (', animasyonlu' if araliklar else '') + (f'  (! {eksik} adımın başlığı yok)' if eksik else ''))
 
+    urunler = urun_guncellemelerini_uygula(urunler)
     veri = {'tarih': datetime.date.today().strftime('%d.%m.%Y'), 'urunler': urunler}
     with open(os.path.join(BURASI, 'veri.js'), 'w', encoding='utf-8') as f:
         f.write('window.KILAVUZ = ' + json.dumps(veri, ensure_ascii=False, separators=(',', ':')) + ';\n')

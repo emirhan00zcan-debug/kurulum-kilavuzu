@@ -1,0 +1,421 @@
+{
+  "slug": "firin-mikrodalga-dolabi",
+  "ad": "Fırın Mikrodalga Dolabı",
+  "kapak": "img/firin-mikrodalga-dolabi/magaza.webp",
+  "aletler": [
+    "Yıldız tornavida"
+  ],
+  "adimlar": [
+    {
+      "no": 0,
+      "tur": "kutu",
+      "baslik": "Montaja hazırlık — minifiks ve kavela; 3 mm geçmeli arkalık",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/00c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 1,
+      "tur": "adim",
+      "baslik": "D alt tablanın dört ayağını hazır tabanlara çevirerek takın",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/01a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/01b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/01c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "tur": "adim",
+      "baslik": "Alt tablayı A sol yana hizalayın; minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/02a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/02b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/02c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "tur": "adim",
+      "baslik": "Alt bölme üstünü A sol yana hizalayın; minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/03a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/03b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/03c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "tur": "adim",
+      "baslik": "Fırın üstü tablayı A sol yana hizalayın; minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/04a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/04b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/04c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "tur": "adim",
+      "baslik": "Mikrodalga üstü tablayı A sol yana hizalayın; minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/05a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/05b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/05c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "tur": "adim",
+      "baslik": "Kısa sabit rafı A sol yana hizalayın; minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/06a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/06b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/06c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "tur": "adim",
+      "baslik": "Üst tablayı A sol yana hizalayın; minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/07a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/07b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/07c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "tur": "adim",
+      "baslik": "C arkalığı sol yan ve alt tabla kanallarına geçirin",
+      "detay": "3 mm arkalık kanala geçer. Yakın çekimde kanalın gerçek model kesiti gösterilir. Kanalın kesin üretim ölçüleri ayrıca doğrulanmalıdır.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/08a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/08b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/08c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "tur": "adim",
+      "baslik": "B sağ yanı kanala ve bağlantılara oturtup minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/09a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/09b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/09c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "tur": "adim",
+      "baslik": "Gövdeyi dik konuma alın; K kapağın menteşe kollarını tabanlara düz kaydırarak geçirin",
+      "detay": "Kapağı destekleyin. Menteşe üzerindeki sabitleme vidası gevşek kalırken kolu tabana düz kaydırarak geçirin. Vidayı çıkarmayın.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/10a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/10b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/10c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 0.0,
+        "son": 3.9
+      }
+    },
+    {
+      "no": 11,
+      "tur": "adim",
+      "baslik": "K kapağın menteşeleri üzerindeki gevşek sabitleme vidalarını sıkın",
+      "detay": "Kol tam oturduktan sonra menteşe üzerindeki gevşek sabitleme vidasını el tornavidasıyla sıkın. İkinci menteşede de aynı işlemi tekrarlayın.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/11a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/11b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/11c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 3.9,
+        "son": 10.2
+      }
+    },
+    {
+      "no": 12,
+      "tur": "adim",
+      "baslik": "K kapağı destekleyerek açılıp kapanmasını kontrol edin",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/12a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/12b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/12c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 10.2,
+        "son": 15.0
+      }
+    },
+    {
+      "no": 13,
+      "tur": "adim",
+      "baslik": "J kapağın menteşe kollarını tabanlara düz kaydırarak geçirin",
+      "detay": "Kapağı destekleyin. Menteşe üzerindeki sabitleme vidası gevşek kalırken kolu tabana düz kaydırarak geçirin. Vidayı çıkarmayın.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/13a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/13b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/13c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 15.0,
+        "son": 18.8
+      }
+    },
+    {
+      "no": 14,
+      "tur": "adim",
+      "baslik": "J kapağın menteşeleri üzerindeki gevşek sabitleme vidalarını sıkın",
+      "detay": "Kol tam oturduktan sonra menteşe üzerindeki gevşek sabitleme vidasını el tornavidasıyla sıkın. İkinci menteşede de aynı işlemi tekrarlayın.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/14a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/14b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/14c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 18.8,
+        "son": 25.2
+      }
+    },
+    {
+      "no": 15,
+      "tur": "adim",
+      "baslik": "J kapağı destekleyerek açılıp kapanmasını kontrol edin",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/15a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/15b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/15c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 25.2,
+        "son": 30.0
+      }
+    },
+    {
+      "no": 16,
+      "tur": "adim",
+      "baslik": "K kapağın kulpunu dıştan tutun; iki vidasını içten sıkın",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/16a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/16b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/16c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "tur": "adim",
+      "baslik": "J kapağın kulpunu dıştan tutun; iki vidasını içten sıkın",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/17a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-mikrodalga-dolabi/v08/17b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/17c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "tur": "adim",
+      "baslik": "Minifiks kapaklarını takın ve birleşimleri kontrol edin",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/18a_islem.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/18c_sonuc.webp"
+        }
+      ]
+    },
+    {
+      "no": 19,
+      "tur": "son",
+      "baslik": "Kurulum tamamlandı — cihaz uyumu ve sabitlemeleri kontrol edin",
+      "detay": "İnceleme taslağı. Cihaz havalandırması, raf yükleri ve duvar sabitlemesi üretim/numune kontrolü bekler.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-mikrodalga-dolabi/v08/19a_islem.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-mikrodalga-dolabi/v08/19c_sonuc.webp"
+        }
+      ]
+    }
+  ],
+  "video": "klip/firin-mikrodalga-dolabi-v08.mp4",
+  "fps": 10,
+  "pdf": "pdf/URUN-09_kurulum_Vidali_Mentese_TASLAK_v08_2026-11-29.pdf"
+}

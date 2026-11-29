@@ -548,6 +548,7 @@
       <span class="tur">${a.tur === 'adim' ? 'Adım ' + a.no + ' · ' + ETIKET[k.tur] : esc(etiket(a))}</span>
       <h2>${esc(a.baslik)}</h2>`;
     if (a.detay) html += `<p>${esc(buyukHarf(a.detay))}.</p>`;
+    if (urun.pdf && (a.tur === 'kutu' || a.tur === 'son')) html += `<p><a class="btn kucuk" href="${esc(urun.pdf)}" target="_blank" rel="noopener">Basılı kılavuz (PDF)</a></p>`;
     if (a.tur === 'kutu' && urun.aletler.length) {
       html += `<div class="aletler"><span>Gereken aletler</span>${urun.aletler.map((x) => `<span>${esc(x)}</span>`).join('')}</div>`;
     }

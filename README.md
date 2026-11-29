@@ -18,6 +18,13 @@
 5. Sayfa verisi: `python olustur.py`, QR kodları: `python qr.py`
 6. `git add -A && git commit -m "..." && git push` — GitHub Pages bir iki dakikada güncellenir.
 
+İncelenmiş ürün revizyonları `urun-guncellemeleri/<ürün>.json` içinde tutulur.
+`olustur.py` bu kayıtları aynı ürünün eski çıktılarının üzerine uygular; böylece tekrar
+üretimde eski montaj talimatları geri gelmez. Görsel/video/PDF yolları depoya göredir.
+Fırın–mikrodalga dolabının v08 kaydı 3 mm geçmeli arkalığı ve düz geçirildikten sonra
+üzerindeki gevşek vida sıkılan menteşeyi gösterir. Menteşe adımları 10–15 animasyonludur.
+Basılı PDF, ürünün ilk ve son adımından açılır. Diğer ürünlerin kayıtları korunur.
+
 ## Dosyalar
 
 | Dosya | Ne işe yarar |
