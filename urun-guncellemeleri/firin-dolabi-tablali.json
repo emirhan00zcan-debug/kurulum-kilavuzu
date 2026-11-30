@@ -1,0 +1,334 @@
+{
+  "slug": "firin-dolabi-tablali",
+  "ad": "Fırın Dolabı (Tablalı)",
+  "kapak": "img/firin-dolabi-tablali/magaza.webp",
+  "aletler": [
+    "Yıldız tornavida",
+    "Çekiç"
+  ],
+  "adimlar": [
+    {
+      "no": 0,
+      "tur": "kutu",
+      "baslik": "Montaja hazırlık — minifiks ve kavela; arkalık yoktur",
+      "detay": "Dolapta arkalık yoktur; arkası fırın kablosu ve havalandırma için açıktır. Gereken aletler: yıldız tornavida ve çekiç.",
+      "kareler": [
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/00c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 0.0,
+        "son": 0.7
+      }
+    },
+    {
+      "no": 1,
+      "tur": "adim",
+      "baslik": "Kavelaları panellerin yüzündeki kenar yuvalarına üstten yerleştirin; başlığına çekiçle vurarak oturtun",
+      "detay": "Kavelalar ayrı poşette gelir. Kavelanın geniş gövdesini panelin yüzündeki kenar yuvasına üstten elle hizalayın; üst başlığına çekiçle vurarak oturtun. Yivli uzun ucu kenardan dışarıda kalır; paneller birleşirken bu uç karşı paneldeki deliğe girer. C alt tablanın iki ucuna 3'er, D orta tablanın iki ucuna 2'şer, A ve B yanların üst kenarına 2'şer, F bazanın üst kenarına 2 kavela: toplam 16.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/01a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/01b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/01c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 0.7,
+        "son": 6.4
+      }
+    },
+    {
+      "no": 2,
+      "tur": "adim",
+      "baslik": "C alt tablanın dört ayağını dörder vidayla takın",
+      "detay": "Her ayağı dört vidayla el tornavidasıyla sıkın.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/02a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/02b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/02c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 6.4,
+        "son": 16.6
+      }
+    },
+    {
+      "no": 3,
+      "tur": "adim",
+      "baslik": "F bazayı alt tablanın önüne alttan hizalayın; minifiksleri arkadan kilitleyin",
+      "detay": "Bazanın kavelaları alt tablanın deliklerine girsin. Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/03a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/03b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/03c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 16.6,
+        "son": 22.3
+      }
+    },
+    {
+      "no": 4,
+      "tur": "adim",
+      "baslik": "A sol yanı yere yatırın; C alt tablayı (ayaklar ve baza takılı) A sol yana hizalayıp minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/04a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/04b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/04c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 22.3,
+        "son": 29.3
+      }
+    },
+    {
+      "no": 5,
+      "tur": "adim",
+      "baslik": "D orta tablayı A sol yana hizalayın; minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/05a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/05b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/05c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 29.3,
+        "son": 34.9
+      }
+    },
+    {
+      "no": 6,
+      "tur": "adim",
+      "baslik": "B sağ yanı alt ve orta tablanın kavelalarına oturtun; minifiksleri kilitleyin",
+      "detay": "Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/06a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/06b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/06c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 34.9,
+        "son": 44.0
+      }
+    },
+    {
+      "no": 7,
+      "tur": "adim",
+      "baslik": "Gövdeyi dik konuma alın; E üst tablayı yanların kavelalarına oturtun; minifiksleri içten kilitleyin",
+      "detay": "Üst tablanın minifiksleri yanların iç yüzündedir; fırın boşluğundan kilitleyin. Minifiks başlığını üzerindeki işarete göre el tornavidasıyla kilitleyin. Gösterilen dönüş hareketi temsilidir.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/07a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/07b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/07c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 44.0,
+        "son": 52.2
+      }
+    },
+    {
+      "no": 8,
+      "tur": "adim",
+      "baslik": "G kapağın kulpunu dıştan tutun; iki vidasını içten sıkın",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/08a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/08b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/08c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 52.2,
+        "son": 58.9
+      }
+    },
+    {
+      "no": 9,
+      "tur": "adim",
+      "baslik": "G kapağın menteşe kollarını alt tablanın tabanlarına düz kaydırarak geçirin",
+      "detay": "Kapağı destekleyin. Menteşe üzerindeki sabitleme vidası gevşek kalırken kolu tabana düz kaydırarak geçirin. Vidayı çıkarmayın.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/09a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/09b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/09c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 58.9,
+        "son": 62.6
+      }
+    },
+    {
+      "no": 10,
+      "tur": "adim",
+      "baslik": "Menteşeler üzerindeki gevşek sabitleme vidalarını sıkın",
+      "detay": "Kol tam oturduktan sonra menteşe üzerindeki gevşek sabitleme vidasını el tornavidasıyla sıkın. İkinci menteşede de aynı işlemi tekrarlayın.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/10a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/10b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/10c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 62.6,
+        "son": 68.6
+      }
+    },
+    {
+      "no": 11,
+      "tur": "adim",
+      "baslik": "G kapağı destekleyerek açıp kapatın; menteşeleri kontrol edin",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/11a_islem.webp"
+        },
+        {
+          "tur": "b",
+          "src": "img/firin-dolabi-tablali/v01/11b_yakin.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/11c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 68.6,
+        "son": 73.3
+      }
+    },
+    {
+      "no": 12,
+      "tur": "adim",
+      "baslik": "Minifiks kapaklarını takın ve birleşimleri kontrol edin",
+      "detay": "",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/12a_islem.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/12c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 73.3,
+        "son": 74.3
+      }
+    },
+    {
+      "no": 13,
+      "tur": "son",
+      "baslik": "Kurulum tamamlandı — cihaz uyumunu ve sabitlemeleri kontrol edin",
+      "detay": "İnceleme taslağı. Bağlantı adetleri, delik yerleri, cihaz havalandırması ve sabitleme üretim/numune kontrolü bekler.",
+      "kareler": [
+        {
+          "tur": "a",
+          "src": "img/firin-dolabi-tablali/v01/13a_islem.webp"
+        },
+        {
+          "tur": "c",
+          "src": "img/firin-dolabi-tablali/v01/13c_sonuc.webp"
+        }
+      ],
+      "klip": {
+        "bas": 74.3,
+        "son": 78.0
+      }
+    }
+  ],
+  "video": "klip/firin-dolabi-tablali-v01-minifiks.mp4",
+  "fps": 10,
+  "pdf": "pdf/URUN-11_kurulum_Minifiks_TASLAK_v01_2026-11-30.pdf"
+}

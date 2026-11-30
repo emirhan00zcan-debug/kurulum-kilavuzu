@@ -37,3 +37,5 @@ Basılı PDF, ürünün ilk ve son adımından açılır. Diğer ürünlerin kay
 | `magaza.py` | `magaza.json` eşleşmesine göre mağazadaki ürün fotoğrafını kart görseli olarak indirir |
 | `qr.py` | `qr/` klasörüne ürün QR kodlarını ve baskı sayfasını üretir |
 | `basliklar.json` | `liste.json`'u olmayan ürünlerin adım başlıkları |
+
+Fırın Dolabı (Tablalı) v01 (30.11.2026): yeni bağlantı sistemi (16 minifiks + 16 kavela), arkalık yok, Samet 10101412 vidalı geçme menteşe; 13 montaj adımının hepsi videolu. Kalıcı kayıt urun-guncellemeleri/firin-dolabi-tablali.json.
